@@ -1,38 +1,38 @@
 [
   {
     "full_name": "ArnasDon/wacrm",
-    "stargazers_count": 4968,
-    "open_issues_count": 34,
-    "forks_count": 8088
+    "stargazers_count": 5098,
+    "open_issues_count": 38,
+    "forks_count": 8192
   },
   {
     "full_name": "Graphify-Labs/graphify",
-    "stargazers_count": 162243,
-    "open_issues_count": 2047,
-    "forks_count": 15671
+    "stargazers_count": 163718,
+    "open_issues_count": 2067,
+    "forks_count": 15838
   },
   {
     "full_name": "invertase/docs.page",
     "stargazers_count": 691,
-    "open_issues_count": 30,
-    "forks_count": 103
+    "open_issues_count": 32,
+    "forks_count": 104
   },
   {
     "full_name": "img2threejs/img2threejs",
-    "stargazers_count": 23377,
-    "open_issues_count": 128,
-    "forks_count": 1986
+    "stargazers_count": 23558,
+    "open_issues_count": 127,
+    "forks_count": 2009
   },
   {
     "full_name": "floci-io/floci",
-    "stargazers_count": 32602,
-    "open_issues_count": 131,
-    "forks_count": 3661
+    "stargazers_count": 32656,
+    "open_issues_count": 129,
+    "forks_count": 3675
   },
   {
     "full_name": "dqev/reicon",
-    "stargazers_count": 1901,
-    "open_issues_count": 7,
+    "stargazers_count": 1904,
+    "open_issues_count": 9,
     "forks_count": 107
   },
   {
@@ -43,20 +43,20 @@
   },
   {
     "full_name": "dicebear/dicebear",
-    "stargazers_count": 10309,
-    "open_issues_count": 7,
-    "forks_count": 452
+    "stargazers_count": 10333,
+    "open_issues_count": 8,
+    "forks_count": 455
   },
   {
     "full_name": "ultraworkers/claw-code",
-    "stargazers_count": 194352,
-    "open_issues_count": 2,
-    "forks_count": 106609
+    "stargazers_count": 194198,
+    "open_issues_count": 1,
+    "forks_count": 106516
   },
   {
     "full_name": "FranciscoMoretti/chat-js",
-    "stargazers_count": 1211,
-    "open_issues_count": 44,
+    "stargazers_count": 1210,
+    "open_issues_count": 45,
     "forks_count": 125
   },
   {
@@ -67,21 +67,21 @@
   },
   {
     "full_name": "jnsahaj/tweakcn",
-    "stargazers_count": 10655,
+    "stargazers_count": 10666,
     "open_issues_count": 59,
-    "forks_count": 674
+    "forks_count": 672
   },
   {
     "full_name": "rybbit-io/rybbit",
-    "stargazers_count": 13501,
-    "open_issues_count": 224,
-    "forks_count": 811
+    "stargazers_count": 13515,
+    "open_issues_count": 225,
+    "forks_count": 810
   },
   {
     "full_name": "vercel/next-forge",
-    "stargazers_count": 7814,
-    "open_issues_count": 45,
-    "forks_count": 743
+    "stargazers_count": 7819,
+    "open_issues_count": 47,
+    "forks_count": 746
   },
   {
     "full_name": "sisig-ai/doctor",
@@ -92,13 +92,13 @@
   {
     "full_name": "felixmosh/bull-board",
     "stargazers_count": 3548,
-    "open_issues_count": 16,
-    "forks_count": 504
+    "open_issues_count": 11,
+    "forks_count": 505
   },
   {
     "full_name": "Billionmail/BillionMail",
-    "stargazers_count": 16557,
-    "open_issues_count": 266,
+    "stargazers_count": 16564,
+    "open_issues_count": 267,
     "forks_count": 1844
   },
   {
@@ -109,33 +109,33 @@
   },
   {
     "full_name": "Nutlope/llamacoder",
-    "stargazers_count": 7170,
+    "stargazers_count": 7169,
     "open_issues_count": 9,
-    "forks_count": 1668
+    "forks_count": 1666
   },
   {
     "full_name": "hexclave/hexclave",
     "stargazers_count": 6903,
-    "open_issues_count": 123,
+    "open_issues_count": 125,
     "forks_count": 527
   },
   {
     "full_name": "DavidHDev/react-bits",
-    "stargazers_count": 54461,
-    "open_issues_count": 0,
-    "forks_count": 2790
+    "stargazers_count": 54783,
+    "open_issues_count": 2,
+    "forks_count": 2814
   },
   {
     "full_name": "valkey-io/valkey",
-    "stargazers_count": 28079,
-    "open_issues_count": 1244,
-    "forks_count": 1575
+    "stargazers_count": 28127,
+    "open_issues_count": 1273,
+    "forks_count": 1595
   },
   {
     "full_name": "puckeditor/puck",
-    "stargazers_count": 13876,
-    "open_issues_count": 196,
-    "forks_count": 1078
+    "stargazers_count": 13889,
+    "open_issues_count": 190,
+    "forks_count": 1086
   },
   {
     "full_name": "invertase/notifee",
@@ -145,38 +145,38 @@
   },
   {
     "full_name": "invertase/react-native-firebase",
-    "stargazers_count": 12336,
+    "stargazers_count": 12340,
     "open_issues_count": 70,
-    "forks_count": 2335
+    "forks_count": 2334
   },
   {
     "full_name": "mui/base-ui",
-    "stargazers_count": 11674,
-    "open_issues_count": 533,
-    "forks_count": 678
+    "stargazers_count": 11700,
+    "open_issues_count": 552,
+    "forks_count": 684
   },
   {
     "full_name": "nestjs/nest",
-    "stargazers_count": 77246,
-    "open_issues_count": 54,
-    "forks_count": 8597
+    "stargazers_count": 77330,
+    "open_issues_count": 59,
+    "forks_count": 8603
   },
   {
     "full_name": "andrewyng/aisuite",
-    "stargazers_count": 16483,
-    "open_issues_count": 191,
-    "forks_count": 1756
+    "stargazers_count": 16499,
+    "open_issues_count": 192,
+    "forks_count": 1757
   },
   {
     "full_name": "reactive-resume/reactive-resume",
-    "stargazers_count": 46696,
-    "open_issues_count": 20,
-    "forks_count": 5044
+    "stargazers_count": 46787,
+    "open_issues_count": 32,
+    "forks_count": 5056
   },
   {
     "full_name": "encoredev/encore",
-    "stargazers_count": 12861,
-    "open_issues_count": 22,
-    "forks_count": 671
+    "stargazers_count": 12864,
+    "open_issues_count": 14,
+    "forks_count": 672
   }
 ]
